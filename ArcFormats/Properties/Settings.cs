@@ -11,7 +11,16 @@ namespace GameRes.Formats.Properties {
     //  The SettingsLoaded event is raised after the setting values are loaded.
     //  The SettingsSaving event is raised before the setting values are saved.
     public sealed partial class Settings {
-        
+
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("")]
+        public string BELLDATATitle
+        {
+            get { return ((string)this["BELLDATATitle"]); }
+            set { this["BELLDATATitle"] = value; }
+        }
+
         public Settings() {
             // // To add event handlers for saving and changing settings, uncomment the lines below:
             //
